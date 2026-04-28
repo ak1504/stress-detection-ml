@@ -17,3 +17,4 @@ This project predicts human stress levels using physiological signals such as HR
 ## Output
 The model classifies stress levels (Low, Medium, High) based on input data.
 # stress detection model
+# stress detection model
